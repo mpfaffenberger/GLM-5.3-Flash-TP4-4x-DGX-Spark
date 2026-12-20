@@ -166,4 +166,4 @@ evidence paths, and why max-seqs 5/10 are not recipe defaults.
 
 ## License
 
-Deployment code is MIT-licensed. Model weights retain their upstream license.
+Deployment code is MITNC-1.0-licensed. Model weights retain their upstream license.
